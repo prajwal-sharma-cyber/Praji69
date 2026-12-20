@@ -1,9 +1,11 @@
 # Hi, I'm Prajwal Sharma 👋
 
-**Master of Computing (Cyber Security) student at Southern Cross University, Melbourne.**
-I build small, tested Python tools for security operations: log detection, phishing triage, traffic analysis and security auditing. Every project here runs, has tests, and uses synthetic data only.
+**Cyber Security graduate — Master of Computing (Cyber Security), Southern Cross University, Melbourne (Dec 2026).**
+I build small, tested Python tools for security operations: detection engineering, phishing triage, identity-threat detection, traffic analysis and security auditing. Every project here runs, has tests, and uses synthetic data only.
 
-Melbourne, Australia · Open to SOC Analyst / Cyber Security Graduate roles
+📍 Melbourne, Australia · 🎯 Open to SOC Analyst / Cyber Security Graduate / IT Support roles · ✅ Full Australian work rights (subclass 485, to Apr 2030) · 🚗 Driver's licence · 🌙 Available for shift work incl. nights/weekends · ⚡ Available to start immediately
+
+🔗 [LinkedIn](https://www.linkedin.com/in/prajwal-sharma-503435175) · ✉️ sharmaprajwal67@icloud.com
 
 ---
 
@@ -18,6 +20,15 @@ Melbourne, Australia · Open to SOC Analyst / Cyber Security Graduate roles
 | [01-cybersecurity-soc-home-lab](https://github.com/prajwal-sharma-cyber/01-cybersecurity-soc-home-lab) | Authentication-log analyser with sliding-window detections and incident report | Python |
 | [moveit-incident-analysis](https://github.com/prajwal-sharma-cyber/moveit-incident-analysis) | Case study of CVE-2023-34362 plus an IIS log threat-hunting script | Python, IR |
 
+## 🆕 New: identity & triage mini-tools
+
+| Project | What it does | ATT&CK |
+|---|---|---|
+| [soc-alert-triage-assistant](projects/soc-alert-triage-assistant) | Scores SIEM alert JSON, maps to ATT&CK, assigns SLA + next steps | Multiple |
+| [mfa-fatigue-detector](projects/mfa-fatigue-detector) | Detects MFA push-bombing bursts in auth logs; CRITICAL if approved during burst | T1621 |
+| [impossible-travel-detector](projects/impossible-travel-detector) | Flags sign-ins requiring >900 km/h travel between locations | T1078 |
+
+## 🗂️ More projects by area
 
 | Area | Project |
 |---|---|
@@ -33,35 +44,31 @@ Melbourne, Australia · Open to SOC Analyst / Cyber Security Graduate roles
 | Tooling | [python-security-toolkit](https://github.com/prajwal-sharma-cyber/python-security-toolkit) - password checker, file integrity monitor |
 | Machine learning | [cnn-image-classification](https://github.com/prajwal-sharma-cyber/cnn-image-classification) - CNNs on CIFAR-10 |
 
-
 ---
 
 ## 🛠️ Skills
 
-**Security operations:** log analysis, detection engineering, MITRE ATT&CK, incident response, phishing analysis, threat hunting
+**Security operations:** alert triage, log analysis, detection engineering, MITRE ATT&CK, incident response, phishing analysis, threat hunting, identity-threat detection (MFA fatigue, impossible travel, password spraying)
 **Network:** Wireshark, TCP/IP, DNS, segmentation, firewall policy review
 **Governance & risk:** risk assessment, vulnerability management (CVSS, KEV), security awareness metrics
 **Cloud & IoT:** AWS IAM, least privilege, MQTT/TLS hardening
 **Programming:** Python (argparse, pytest, Scapy, pandas), SQL, Java, Git & GitHub Actions
-
-## 🎯 Currently
-
-- Building a Wazuh SIEM home lab and writing detections for it
-- Studying for CompTIA Security+ *(edit to match what you are actually doing)*
+**Support:** structured troubleshooting, case documentation, escalation, customer communication (Microsoft 365, Windows)
 
 ## 🎓 Education
-
-**Master of Computing - Cyber Security**, Southern Cross University
-**Bachelor of Computer Applications**, Presidency College, Bangalore
+- **Master of Computing (Cyber Security)** — Southern Cross University, Melbourne (2025–2026)
+- **Bachelor of Computer Applications** — Presidency College, Bangalore (2016–2019)
+- AI Cybersecurity and Governance (Columbia University) · Anthropic Claude Academy certificates
 
 ## 💼 Experience
-
-Technical support and customer-facing troubleshooting, and technology-enabled warehouse and logistics operations: diagnosing problems under pressure, keeping accurate records and following process - the day-to-day habits of a SOC analyst.
+- **Cybersecurity Intern, Code Aspire** (2024–2025): alert/log triage, incident investigation and evidence, vulnerability & patch tracking, access reviews, security documentation.
+- **Technical Support, Teleperformance** (2023–2024): structured troubleshooting for global customers, documentation, escalation.
+- **Analyst – Technical Operations, eClerx** (2021–2023): incident prioritisation, backend coordination, tracking to resolution.
+- **Warehouse & Logistics Operations, Spectrum Brands Australia** (2025–present, casual).
 
 ---
 
 ## 🤝 Connect
-Email : Sharmaprajwal67@gmail.com
+[LinkedIn](https://www.linkedin.com/in/prajwal-sharma-503435175) · sharmaprajwal67@icloud.com
 
-Thanks for visiting my profile!
-
+*All projects are defensive, educational, and use synthetic data only.*
