@@ -24,9 +24,9 @@ I build small, tested Python tools for security operations: detection engineerin
 
 | Project | What it does | ATT&CK |
 |---|---|---|
-| [soc-alert-triage-assistant](projects/soc-alert-triage-assistant) | Scores SIEM alert JSON, maps to ATT&CK, assigns SLA + next steps | Multiple |
-| [mfa-fatigue-detector](projects/mfa-fatigue-detector) | Detects MFA push-bombing bursts in auth logs; CRITICAL if approved during burst | T1621 |
-| [impossible-travel-detector](projects/impossible-travel-detector) | Flags sign-ins requiring >900 km/h travel between locations | T1078 |
+| [soc-alert-triage-assistant](https://github.com/prajwal-sharma-cyber/soc-alert-triage-assistant) | Scores SIEM alert JSON, maps to ATT&CK, assigns SLA + next steps | Multiple |
+| [mfa-fatigue-detector](https://github.com/prajwal-sharma-cyber/mfa-fatigue-detector) | Detects MFA push-bombing bursts in auth logs; CRITICAL if approved during burst | T1621 |
+| [impossible-travel-detector](https://github.com/prajwal-sharma-cyber/impossible-travel-detector) | Flags sign-ins requiring >900 km/h travel between locations | T1078 |
 
 ## 🗂️ More projects by area
 
