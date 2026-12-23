@@ -3,11 +3,21 @@
 **Cyber Security graduate — Master of Computing (Cyber Security), Southern Cross University, Melbourne (Dec 2026).**
 I build small, tested Python tools for security operations: detection engineering, phishing triage, identity-threat detection, traffic analysis and security auditing. Every project here runs, has tests, and uses synthetic data only.
 
-📍 Melbourne, Australia · 🎯 Open to SOC Analyst / Cyber Security Graduate / IT Support roles · ✅ Full Australian work rights (subclass 485, to Apr 2030) · 🚗 Driver's licence · 🌙 Available for shift work incl. nights/weekends · ⚡ Available to start immediately
+📍 Melbourne, Australia · 🎯 Open to IT Support / Service Desk / SOC Analyst roles in Melbourne · ✅ Full Australian work rights (subclass 485, to Apr 2030) · 🚗 Driver's licence · 🌙 Available for shift work incl. nights/weekends · ⚡ Available to start immediately
 
 🔗 [LinkedIn](https://www.linkedin.com/in/prajwal-sharma-503435175) · ✉️ sharmaprajwal67@icloud.com
 
 ---
+
+## ⭐ Start here — my 3 pinned projects
+
+| Project | Why it matters |
+|---|---|
+| [01-cybersecurity-soc-home-lab](https://github.com/prajwal-sharma-cyber/01-cybersecurity-soc-home-lab) | **Flagship:** a working mini-SOC — synthetic auth logs → detections (brute force, spraying, success-after-failure) → ATT&CK mapping → full incident walkthrough. Start here. |
+| [network-traffic-analyzer](https://github.com/prajwal-sharma-cyber/network-traffic-analyzer) | PCAP analysis: port scans, DNS tunnelling, cleartext credentials, C2 beaconing detection. |
+| [python-security-toolkit](https://github.com/prajwal-sharma-cyber/python-security-toolkit) | Everyday analyst utilities: IOC extraction/defanging, password & file-integrity checks, tested. |
+
+Also strong: [log-detection-engine](https://github.com/prajwal-sharma-cyber/log-detection-engine) (12 ATT&CK-mapped rules + [coverage map](https://github.com/prajwal-sharma-cyber/log-detection-engine/blob/main/docs/coverage-map.md)) · [soc-alert-triage-assistant](https://github.com/prajwal-sharma-cyber/soc-alert-triage-assistant) (triage scoring + 5 SOC playbooks) · [phishing-email-analyzer](https://github.com/prajwal-sharma-cyber/phishing-email-analyzer)
 
 ## 🔐 Featured projects
 
