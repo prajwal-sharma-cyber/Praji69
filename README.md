@@ -38,6 +38,18 @@ Also strong: [log-detection-engine](https://github.com/prajwal-sharma-cyber/log-
 | [mfa-fatigue-detector](https://github.com/prajwal-sharma-cyber/mfa-fatigue-detector) | Detects MFA push-bombing bursts in auth logs; CRITICAL if approved during burst | T1621 |
 | [impossible-travel-detector](https://github.com/prajwal-sharma-cyber/impossible-travel-detector) | Flags sign-ins requiring >900 km/h travel between locations | T1078 |
 
+## 🎮 Fun interactive projects — try them in your browser
+
+Small games that teach real SOC and security-awareness skills. **How to access:** open a project, read its README for the exact steps, then clone it and open `index.html` in your browser — no install, no account, and nothing leaves your machine.
+
+| Project | What you do | What it teaches |
+|---|---|---|
+| [phishing-spotter-game](https://github.com/prajwal-sharma-cyber/phishing-spotter-game) | Judge 8 emails: phishing or legit? | Sender spoofing, look-alike domains, urgency tricks (T1566) |
+| [password-strength-arcade](https://github.com/prajwal-sharma-cyber/password-strength-arcade) | Score practice passwords against entropy and crack-time estimates | Why passphrases beat short complex passwords (T1110) |
+| [soc-triage-simulator](https://github.com/prajwal-sharma-cyber/soc-triage-simulator) | Triage simulated SOC alerts and pick the right response | Alert prioritisation, severity calls, escalation judgement |
+
+Every serious project README also has a **How to access this project** section with clone/run commands, sample output and features, so an employer or learner can run each tool in about two minutes.
+
 ## 🗂️ More projects by area
 
 | Area | Project |
