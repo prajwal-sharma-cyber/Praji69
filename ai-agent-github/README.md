@@ -2,9 +2,9 @@
 
 ## 🎬 Demo video
 
-[![AI Agent demo — watch the video](demo/thumbnail.svg)](https://htmlpreview.github.io/?https://github.com/prajwal-sharma-cyber/Praji69/blob/main/ai-agent-github/demo/index.html)
+[![AI Agent demo — watch the video](demo/thumbnail.svg)](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/ai-agent-github/demo/index.html)
 
-**[▶ Watch the 32-second demo](https://htmlpreview.github.io/?https://github.com/prajwal-sharma-cyber/Praji69/blob/main/ai-agent-github/demo/index.html)** — I ask the agent intelligent questions (issue triage, SOC alert triage, MFA fatigue) and it answers live from my code. Demo page source: [`demo/index.html`](demo/index.html)
+**[▶ Watch the 32-second demo](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/ai-agent-github/demo/index.html)** — I ask the agent intelligent questions (issue triage, SOC alert triage, MFA fatigue) and it answers live from my code. Demo page source: [`demo/index.html`](demo/index.html)
 
 ## What it does
 An observe → plan → act agent that reads a GitHub issue, classifies it (bug / feature / security / docs / performance), scores severity, searches the codebase for relevant files, and outputs a suggested fix plan plus a draft reply to the reporter.
