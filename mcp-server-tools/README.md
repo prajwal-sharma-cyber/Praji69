@@ -35,3 +35,8 @@ Add this server to your client's MCP config with command `python3` and args `["/
 ```bash
 python3 -m pytest test_mcp.py -v
 ```
+
+
+## Demo video
+
+▶️ [Watch the MCP Server demo](demo/index.html) — 32s vertical demo with real run output (download/open the HTML player, or view the MP4 in your_files copy).

@@ -35,3 +35,8 @@ python3 -m pytest test_rag.py -v
 
 ## Measured quality
 See the companion [rag-evals](../rag-evals/) project: 50 questions, 86% retrieval hit@1, 98% hit@3, 98% answer keyword accuracy.
+
+
+## Demo video
+
+▶️ [Watch the RAG From Scratch demo](demo/index.html) — 32s vertical demo with real run output (download/open the HTML player, or view the MP4 in your_files copy).

@@ -48,3 +48,8 @@ Replace the contents of `data.txt` with any plain text, then run `python3 prajig
 python3 -m pytest test_prajigpt.py -v
 ```
 Tests cover the causal mask, generation length, and that loss decreases during training.
+
+
+## Demo video
+
+▶️ [Watch the PrajiGPT demo](demo/index.html) — 32s vertical demo with real run output (download/open the HTML player, or view the MP4 in your_files copy).
