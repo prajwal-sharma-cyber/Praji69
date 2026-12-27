@@ -1,8 +1,104 @@
-# 5 AI Projects (Dec 2026)
+# Hi, I'm Prajwal Sharma 👋
+
+**Cyber Security graduate — Master of Computing (Cyber Security), Southern Cross University, Melbourne (Dec 2026).**
+I build small, tested Python tools for security operations: detection engineering, phishing triage, identity-threat detection, traffic analysis and security auditing. Every project here runs, has tests, and uses synthetic data only.
+
+📍 Melbourne, Australia · 🎯 Open to IT Support / Service Desk / SOC Analyst roles in Melbourne · ✅ Full Australian work rights (subclass 485, to Apr 2030) · 🚗 Driver's licence · 🌙 Available for shift work incl. nights/weekends · ⚡ Available to start immediately
+
+🔗 [LinkedIn](https://www.linkedin.com/in/prajwal-sharma-503435175) · ✉️ sharmaprajwal67@icloud.com
+
+---
+
+## ⭐ Start here — my 3 pinned projects
+
+| Project | Why it matters |
+|---|---|
+| [01-cybersecurity-soc-home-lab](https://github.com/prajwal-sharma-cyber/01-cybersecurity-soc-home-lab) | **Flagship:** a working mini-SOC — synthetic auth logs → detections (brute force, spraying, success-after-failure) → ATT&CK mapping → full incident walkthrough. Start here. |
+| [network-traffic-analyzer](https://github.com/prajwal-sharma-cyber/network-traffic-analyzer) | PCAP analysis: port scans, DNS tunnelling, cleartext credentials, C2 beaconing detection. |
+| [python-security-toolkit](https://github.com/prajwal-sharma-cyber/python-security-toolkit) | Everyday analyst utilities: IOC extraction/defanging, password & file-integrity checks, tested. |
+
+Also strong: [log-detection-engine](https://github.com/prajwal-sharma-cyber/log-detection-engine) (12 ATT&CK-mapped rules + [coverage map](https://github.com/prajwal-sharma-cyber/log-detection-engine/blob/main/docs/coverage-map.md)) · [soc-alert-triage-assistant](https://github.com/prajwal-sharma-cyber/soc-alert-triage-assistant) (triage scoring + 5 SOC playbooks) · [phishing-email-analyzer](https://github.com/prajwal-sharma-cyber/phishing-email-analyzer)
+
+## 🔐 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [log-detection-engine](https://github.com/prajwal-sharma-cyber/log-detection-engine) | Sigma-style YAML rules over Linux auth logs: brute force, password spraying, persistence, privilege abuse. ATT&CK-mapped HTML reports | Python, YAML, pytest |
+| [phishing-email-analyzer](https://github.com/prajwal-sharma-cyber/phishing-email-analyzer) | Triage `.eml` files: SPF/DKIM/DMARC, spoofed senders, look-alike links, risky attachments, verdict + report | Python (stdlib) |
+| [network-traffic-analyzer](https://github.com/prajwal-sharma-cyber/network-traffic-analyzer) | Finds port scans, DNS tunnelling and cleartext credentials in PCAP files | Python, Scapy, Wireshark |
+| [web-security-headers-scanner](https://github.com/prajwal-sharma-cyber/web-security-headers-scanner) | Grades HTTP security headers, cookies and TLS from A+ to F | Python, requests |
+| [01-cybersecurity-soc-home-lab](https://github.com/prajwal-sharma-cyber/01-cybersecurity-soc-home-lab) | Authentication-log analyser with sliding-window detections and incident report | Python |
+| [moveit-incident-analysis](https://github.com/prajwal-sharma-cyber/moveit-incident-analysis) | Case study of CVE-2023-34362 plus an IIS log threat-hunting script | Python, IR |
+
+## 🆕 New: identity & triage mini-tools
+
+| Project | What it does | ATT&CK |
+|---|---|---|
+| [soc-alert-triage-assistant](https://github.com/prajwal-sharma-cyber/soc-alert-triage-assistant) | Scores SIEM alert JSON, maps to ATT&CK, assigns SLA + next steps | Multiple |
+| [mfa-fatigue-detector](https://github.com/prajwal-sharma-cyber/mfa-fatigue-detector) | Detects MFA push-bombing bursts in auth logs; CRITICAL if approved during burst | T1621 |
+| [impossible-travel-detector](https://github.com/prajwal-sharma-cyber/impossible-travel-detector) | Flags sign-ins requiring >900 km/h travel between locations | T1078 |
+
+## 🎮 Fun interactive projects — try them in your browser
+
+Small games that teach real SOC and security-awareness skills. **How to access:** open a project, read its README for the exact steps, then clone it and open `index.html` in your browser — no install, no account, and nothing leaves your machine.
+
+| Project | What you do | What it teaches |
+|---|---|---|
+| [phishing-spotter-game](https://github.com/prajwal-sharma-cyber/phishing-spotter-game) | Judge 8 emails: phishing or legit? | Sender spoofing, look-alike domains, urgency tricks (T1566) |
+| [password-strength-arcade](https://github.com/prajwal-sharma-cyber/password-strength-arcade) | Score practice passwords against entropy and crack-time estimates | Why passphrases beat short complex passwords (T1110) |
+| [soc-triage-simulator](https://github.com/prajwal-sharma-cyber/soc-triage-simulator) | Triage simulated SOC alerts and pick the right response | Alert prioritisation, severity calls, escalation judgement |
+
+Every serious project README also has a **How to access this project** section with clone/run commands, sample output and features, so an employer or learner can run each tool in about two minutes.
+
+## 🗂️ More projects by area
+
+| Area | Project |
+|---|---|
+| Vulnerability management | [vulnerability-management-lab](https://github.com/prajwal-sharma-cyber/vulnerability-management-lab) - CVSS + CISA KEV prioritisation with SLAs |
+| Threat intelligence | [mitre-attack-threat-analysis](https://github.com/prajwal-sharma-cyber/mitre-attack-threat-analysis) - detection coverage and ATT&CK Navigator layers |
+| GRC | [information-security-risk-assessment](https://github.com/prajwal-sharma-cyber/information-security-risk-assessment) - 5x5 risk register, residual risk, heat map |
+| Network security | [network-security-lab](https://github.com/prajwal-sharma-cyber/network-security-lab) - firewall rule-base auditor |
+| Cloud security | [cloud-security-basics](https://github.com/prajwal-sharma-cyber/cloud-security-basics) - AWS IAM least-privilege analyser |
+| Forensics | [digital-forensics-autopsy-lab](https://github.com/prajwal-sharma-cyber/digital-forensics-autopsy-lab) - evidence hashing, chain of custody, timelines |
+| AppSec | [sql-security-analysis](https://github.com/prajwal-sharma-cyber/sql-security-analysis) - SQL injection vs parameterised queries, PBKDF2 |
+| IoT security | [smart-campus-iot-security](https://github.com/prajwal-sharma-cyber/smart-campus-iot-security), [smart-farming-iot-security](https://github.com/prajwal-sharma-cyber/smart-farming-iot-security) - device and MQTT broker auditors |
+| Human risk | [phishing-social-engineering-analysis](https://github.com/prajwal-sharma-cyber/phishing-social-engineering-analysis), [security-awareness-program](https://github.com/prajwal-sharma-cyber/security-awareness-program) |
+| Tooling | [python-security-toolkit](https://github.com/prajwal-sharma-cyber/python-security-toolkit) - password checker, file integrity monitor |
+| Machine learning | [cnn-image-classification](https://github.com/prajwal-sharma-cyber/cnn-image-classification) - CNNs on CIFAR-10 |
+
+---
+
+## 🛠️ Skills
+
+**Security operations:** alert triage, log analysis, detection engineering, MITRE ATT&CK, incident response, phishing analysis, threat hunting, identity-threat detection (MFA fatigue, impossible travel, password spraying)
+**Network:** Wireshark, TCP/IP, DNS, segmentation, firewall policy review
+**Governance & risk:** risk assessment, vulnerability management (CVSS, KEV), security awareness metrics
+**Cloud & IoT:** AWS IAM, least privilege, MQTT/TLS hardening
+**Programming:** Python (argparse, pytest, Scapy, pandas), SQL, Java, Git & GitHub Actions
+**Support:** structured troubleshooting, case documentation, escalation, customer communication (Microsoft 365, Windows)
+
+## 🎓 Education
+- **Master of Computing (Cyber Security)** — Southern Cross University, Melbourne (2025–2026)
+- **Bachelor of Computer Applications** — Presidency College, Bangalore (2016–2019)
+- AI Cybersecurity and Governance (Columbia University) · Anthropic Claude Academy certificates
+
+## 💼 Experience
+- **Cybersecurity Intern, Code Aspire** (2024–2025): alert/log triage, incident investigation and evidence, vulnerability & patch tracking, access reviews, security documentation.
+- **Technical Support, Teleperformance** (2023–2024): structured troubleshooting for global customers, documentation, escalation.
+- **Analyst – Technical Operations, eClerx** (2021–2023): incident prioritisation, backend coordination, tracking to resolution.
+- **Warehouse & Logistics Operations, Spectrum Brands Australia** (2025–present, casual).
+
+---
+
+## 🤝 Connect
+[LinkedIn](https://www.linkedin.com/in/prajwal-sharma-503435175) · sharmaprajwal67@icloud.com
+
+*All projects are defensive, educational, and use synthetic data only.*
+
+
+## 🤖 AI Projects (Dec 2026)
 1. [Apna GPT](apna-gpt/) — tiny GPT from scratch in NumPy (causal attention, hand-written backprop, Adam)
 2. [RAG From Scratch](rag-from-scratch/) — chunking, TF-IDF embeddings, cosine retrieval, cited answers
 3. [AI Agent](ai-agent-github/) — GitHub issue triage agent (classify, search codebase, fix plan)
 4. [MCP Server](mcp-server-tools/) — Model Context Protocol server, 4 security tools
 5. [RAG Evals](rag-evals/) — 50-question benchmark: 86% hit@1, 98% hit@3, 98% keyword accuracy
-## How to access this project
-Open any folder above and follow its README. Each runs with plain `python3`, no API keys.
