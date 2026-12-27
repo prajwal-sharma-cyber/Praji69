@@ -1,0 +1,677 @@
+{
+ "summary": {
+  "total": 50,
+  "hit_at_1": 0.86,
+  "hit_at_3": 0.98,
+  "keyword_accuracy": 0.98
+ },
+ "results": [
+  {
+   "question": "What does SOC triage involve?",
+   "expected_doc": "soc-triage",
+   "expected_keyword": "triage",
+   "retrieved": [
+    "soc-triage",
+    "iam"
+   ],
+   "answer": "SOC triage means reviewing alerts, checking severity, enriching with context, and escalating true positives.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What should analysts do with true positives?",
+   "expected_doc": "soc-triage",
+   "expected_keyword": "escalating",
+   "retrieved": [
+    "siem",
+    "soc-triage",
+    "iam"
+   ],
+   "answer": "rules reduces false positives for analysts.",
+   "hit_at_1": false,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Where do analysts document steps?",
+   "expected_doc": "soc-triage",
+   "expected_keyword": "ticket",
+   "retrieved": [
+    "soc-triage",
+    "siem"
+   ],
+   "answer": "Analysts document every step in the ticket.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does mean time to respond measure?",
+   "expected_doc": "soc-triage",
+   "expected_keyword": "respond",
+   "retrieved": [
+    "soc-triage",
+    "soc-triage",
+    "iam"
+   ],
+   "answer": "Mean time to respond measures how fast the team acts.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What context step happens in triage?",
+   "expected_doc": "soc-triage",
+   "expected_keyword": "enriching",
+   "retrieved": [
+    "soc-triage",
+    "iam"
+   ],
+   "answer": "SOC triage means reviewing alerts, checking severity, enriching with context, and escalating true positives.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do phishing emails impersonate?",
+   "expected_doc": "phishing",
+   "expected_keyword": "trusted",
+   "retrieved": [
+    "phishing",
+    "phishing",
+    "iam"
+   ],
+   "answer": "Phishing emails impersonate trusted senders to steal credentials.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do phishing emails steal?",
+   "expected_doc": "phishing",
+   "expected_keyword": "credentials",
+   "retrieved": [
+    "phishing",
+    "phishing",
+    "iam"
+   ],
+   "answer": "Phishing emails impersonate trusted senders to steal credentials.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What should you check in a phishing email?",
+   "expected_doc": "phishing",
+   "expected_keyword": "domain",
+   "retrieved": [
+    "phishing",
+    "phishing",
+    "iam"
+   ],
+   "answer": "an email link.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Should you enter passwords from email links?",
+   "expected_doc": "phishing",
+   "expected_keyword": "never",
+   "retrieved": [
+    "phishing",
+    "phishing",
+    "passwords"
+   ],
+   "answer": "Check the sender domain, hover over links, and never enter passwords from an email link.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Who do you report phishing to?",
+   "expected_doc": "phishing",
+   "expected_keyword": "security",
+   "retrieved": [
+    "phishing",
+    "phishing",
+    "iam"
+   ],
+   "answer": "Report phishing to the security team.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does MFA add beyond a password?",
+   "expected_doc": "mfa",
+   "expected_keyword": "second",
+   "retrieved": [
+    "mfa",
+    "mfa",
+    "passwords"
+   ],
+   "answer": "Multi factor authentication adds a second proof of identity beyond a password.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What is MFA fatigue?",
+   "expected_doc": "mfa",
+   "expected_keyword": "spam",
+   "retrieved": [
+    "mfa",
+    "mfa",
+    "iam"
+   ],
+   "answer": "Number matching helps stop MFA fatigue.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What stops MFA fatigue?",
+   "expected_doc": "mfa",
+   "expected_keyword": "number matching",
+   "retrieved": [
+    "mfa",
+    "mfa",
+    "iam"
+   ],
+   "answer": "Number matching helps stop MFA fatigue.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do attackers spam in MFA fatigue?",
+   "expected_doc": "mfa",
+   "expected_keyword": "push",
+   "retrieved": [
+    "mfa",
+    "mfa",
+    "iam"
+   ],
+   "answer": "Number matching helps stop MFA fatigue.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does multi factor authentication prove?",
+   "expected_doc": "mfa",
+   "expected_keyword": "identity",
+   "retrieved": [
+    "mfa",
+    "iam"
+   ],
+   "answer": "Multi factor authentication adds a second proof of identity beyond a password.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Where should strong passwords be stored?",
+   "expected_doc": "passwords",
+   "expected_keyword": "manager",
+   "retrieved": [
+    "passwords",
+    "incident-response",
+    "phishing"
+   ],
+   "answer": "Strong passwords are long, unique, and stored in a password manager.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What is password spraying?",
+   "expected_doc": "passwords",
+   "expected_keyword": "common",
+   "retrieved": [
+    "passwords",
+    "iam",
+    "mfa"
+   ],
+   "answer": "Password spraying tries common passwords against many accounts.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What slows brute force attacks?",
+   "expected_doc": "passwords",
+   "expected_keyword": "lockout",
+   "retrieved": [
+    "passwords",
+    "iam",
+    "mfa"
+   ],
+   "answer": "Lockout policies slow brute force attacks.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Strong passwords should be long and what?",
+   "expected_doc": "passwords",
+   "expected_keyword": "unique",
+   "retrieved": [
+    "passwords",
+    "incident-response",
+    "iam"
+   ],
+   "answer": "Strong passwords are long, unique, and stored in a password manager.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Password spraying tries passwords against what?",
+   "expected_doc": "passwords",
+   "expected_keyword": "accounts",
+   "retrieved": [
+    "passwords",
+    "iam",
+    "mfa"
+   ],
+   "answer": "Password spraying tries common passwords against many accounts.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What are incident response phases?",
+   "expected_doc": "incident-response",
+   "expected_keyword": "contain",
+   "retrieved": [
+    "incident-response",
+    "iam"
+   ],
+   "answer": "Incident response follows prepare, detect, contain, eradicate, recover, and lessons learned.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does containment do?",
+   "expected_doc": "incident-response",
+   "expected_keyword": "isolates",
+   "retrieved": [
+    "iam",
+    "incident-response"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": false,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What should be preserved before rebuilding?",
+   "expected_doc": "incident-response",
+   "expected_keyword": "evidence",
+   "retrieved": [
+    "incident-response",
+    "iam"
+   ],
+   "answer": "Evidence should be preserved before rebuilding systems.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What comes after eradicate?",
+   "expected_doc": "incident-response",
+   "expected_keyword": "recover",
+   "retrieved": [
+    "iam",
+    "incident-response"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": false,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What is the final IR phase?",
+   "expected_doc": "incident-response",
+   "expected_keyword": "lessons",
+   "retrieved": [
+    "iam"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": false,
+   "hit_at_3": false,
+   "keyword_ok": false
+  },
+  {
+   "question": "What does a SIEM collect?",
+   "expected_doc": "siem",
+   "expected_keyword": "logs",
+   "retrieved": [
+    "siem",
+    "iam"
+   ],
+   "answer": "A SIEM collects logs from endpoints, servers, and cloud services.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do detection rules alert on?",
+   "expected_doc": "siem",
+   "expected_keyword": "suspicious",
+   "retrieved": [
+    "siem",
+    "siem",
+    "iam"
+   ],
+   "answer": "Detection rules alert on suspicious patterns like impossible travel.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What reduces false positives?",
+   "expected_doc": "siem",
+   "expected_keyword": "tuning",
+   "retrieved": [
+    "siem",
+    "siem",
+    "iam"
+   ],
+   "answer": "rules reduces false positives for analysts.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "SIEM logs come from endpoints and what?",
+   "expected_doc": "siem",
+   "expected_keyword": "cloud",
+   "retrieved": [
+    "siem",
+    "iam"
+   ],
+   "answer": "A SIEM collects logs from endpoints, servers, and cloud services.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Impossible travel is detected by what?",
+   "expected_doc": "siem",
+   "expected_keyword": "rules",
+   "retrieved": [
+    "siem",
+    "iam"
+   ],
+   "answer": "Detection rules alert on suspicious patterns like impossible travel.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does vulnerability management scan?",
+   "expected_doc": "vuln-management",
+   "expected_keyword": "systems",
+   "retrieved": [
+    "vuln-management",
+    "iam"
+   ],
+   "answer": "Vulnerability management scans systems, prioritises by severity and exposure, and tracks patching.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Which vulnerabilities are patched first?",
+   "expected_doc": "vuln-management",
+   "expected_keyword": "critical",
+   "retrieved": [
+    "vuln-management"
+   ],
+   "answer": "Critical vulnerabilities on internet facing systems are patched first.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What verifies remediation?",
+   "expected_doc": "vuln-management",
+   "expected_keyword": "rescans",
+   "retrieved": [
+    "vuln-management",
+    "iam"
+   ],
+   "answer": "Rescans verify remediation.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Prioritisation uses severity and what?",
+   "expected_doc": "vuln-management",
+   "expected_keyword": "exposure",
+   "retrieved": [
+    "iam",
+    "soc-triage",
+    "vuln-management"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": false,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does vuln management track?",
+   "expected_doc": "vuln-management",
+   "expected_keyword": "patching",
+   "retrieved": [
+    "iam",
+    "grc",
+    "vuln-management"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": false,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does IAM control?",
+   "expected_doc": "iam",
+   "expected_keyword": "access",
+   "retrieved": [
+    "iam"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What is least privilege?",
+   "expected_doc": "iam",
+   "expected_keyword": "only",
+   "retrieved": [
+    "iam"
+   ],
+   "answer": "Least privilege gives users only the access they need.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do access reviews remove?",
+   "expected_doc": "iam",
+   "expected_keyword": "stale",
+   "retrieved": [
+    "iam"
+   ],
+   "answer": "Access reviews remove stale permissions regularly.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Least privilege gives users access they what?",
+   "expected_doc": "iam",
+   "expected_keyword": "need",
+   "retrieved": [
+    "iam"
+   ],
+   "answer": "Least privilege gives users only the access they need.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "IAM stands for identity and what?",
+   "expected_doc": "iam",
+   "expected_keyword": "access",
+   "retrieved": [
+    "iam",
+    "mfa"
+   ],
+   "answer": "Identity and access management controls who can access what.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does segmentation limit?",
+   "expected_doc": "network-security",
+   "expected_keyword": "lateral",
+   "retrieved": [
+    "network-security",
+    "iam"
+   ],
+   "answer": "Network segmentation limits lateral movement between systems.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do firewalls filter?",
+   "expected_doc": "network-security",
+   "expected_keyword": "traffic",
+   "retrieved": [
+    "network-security",
+    "iam"
+   ],
+   "answer": "Firewalls filter traffic by rules, ports, and protocols.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What captures packets?",
+   "expected_doc": "network-security",
+   "expected_keyword": "wireshark",
+   "retrieved": [
+    "network-security",
+    "iam"
+   ],
+   "answer": "Wireshark captures packets for traffic analysis.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Firewalls filter by rules ports and what?",
+   "expected_doc": "network-security",
+   "expected_keyword": "protocols",
+   "retrieved": [
+    "network-security",
+    "siem",
+    "siem"
+   ],
+   "answer": "Firewalls filter traffic by rules, ports, and protocols.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Wireshark is used for traffic what?",
+   "expected_doc": "network-security",
+   "expected_keyword": "analysis",
+   "retrieved": [
+    "network-security",
+    "iam"
+   ],
+   "answer": "Wireshark captures packets for traffic analysis.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What does GRC align security with?",
+   "expected_doc": "grc",
+   "expected_keyword": "business",
+   "retrieved": [
+    "phishing",
+    "iam",
+    "grc"
+   ],
+   "answer": "Report phishing to the security team.",
+   "hit_at_1": false,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do risk registers track?",
+   "expected_doc": "grc",
+   "expected_keyword": "threats",
+   "retrieved": [
+    "grc",
+    "iam"
+   ],
+   "answer": "Risk registers track threats, likelihood, and impact.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "What do policies define?",
+   "expected_doc": "grc",
+   "expected_keyword": "behaviour",
+   "retrieved": [
+    "grc",
+    "iam",
+    "passwords"
+   ],
+   "answer": "Policies define expected behaviour and controls.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "Risk registers track likelihood and what?",
+   "expected_doc": "grc",
+   "expected_keyword": "impact",
+   "retrieved": [
+    "grc",
+    "iam"
+   ],
+   "answer": "Risk registers track threats, likelihood, and impact.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  },
+  {
+   "question": "GRC stands for governance risk and what?",
+   "expected_doc": "grc",
+   "expected_keyword": "compliance",
+   "retrieved": [
+    "grc",
+    "iam"
+   ],
+   "answer": "Governance risk and compliance aligns security with business goals.",
+   "hit_at_1": true,
+   "hit_at_3": true,
+   "keyword_ok": true
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "question": "What does SOC triage involve?",
+  "expected_doc": "soc-triage",
+  "expected_keyword": "triage"
+ },
+ {
+  "question": "What should analysts do with true positives?",
+  "expected_doc": "soc-triage",
+  "expected_keyword": "escalating"
+ },
+ {
+  "question": "Where do analysts document steps?",
+  "expected_doc": "soc-triage",
+  "expected_keyword": "ticket"
+ },
+ {
+  "question": "What does mean time to respond measure?",
+  "expected_doc": "soc-triage",
+  "expected_keyword": "respond"
+ },
+ {
+  "question": "What context step happens in triage?",
+  "expected_doc": "soc-triage",
+  "expected_keyword": "enriching"
+ },
+ {
+  "question": "What do phishing emails impersonate?",
+  "expected_doc": "phishing",
+  "expected_keyword": "trusted"
+ },
+ {
+  "question": "What do phishing emails steal?",
+  "expected_doc": "phishing",
+  "expected_keyword": "credentials"
+ },
+ {
+  "question": "What should you check in a phishing email?",
+  "expected_doc": "phishing",
+  "expected_keyword": "domain"
+ },
+ {
+  "question": "Should you enter passwords from email links?",
+  "expected_doc": "phishing",
+  "expected_keyword": "never"
+ },
+ {
+  "question": "Who do you report phishing to?",
+  "expected_doc": "phishing",
+  "expected_keyword": "security"
+ },
+ {
+  "question": "What does MFA add beyond a password?",
+  "expected_doc": "mfa",
+  "expected_keyword": "second"
+ },
+ {
+  "question": "What is MFA fatigue?",
+  "expected_doc": "mfa",
+  "expected_keyword": "spam"
+ },
+ {
+  "question": "What stops MFA fatigue?",
+  "expected_doc": "mfa",
+  "expected_keyword": "number matching"
+ },
+ {
+  "question": "What do attackers spam in MFA fatigue?",
+  "expected_doc": "mfa",
+  "expected_keyword": "push"
+ },
+ {
+  "question": "What does multi factor authentication prove?",
+  "expected_doc": "mfa",
+  "expected_keyword": "identity"
+ },
+ {
+  "question": "Where should strong passwords be stored?",
+  "expected_doc": "passwords",
+  "expected_keyword": "manager"
+ },
+ {
+  "question": "What is password spraying?",
+  "expected_doc": "passwords",
+  "expected_keyword": "common"
+ },
+ {
+  "question": "What slows brute force attacks?",
+  "expected_doc": "passwords",
+  "expected_keyword": "lockout"
+ },
+ {
+  "question": "Strong passwords should be long and what?",
+  "expected_doc": "passwords",
+  "expected_keyword": "unique"
+ },
+ {
+  "question": "Password spraying tries passwords against what?",
+  "expected_doc": "passwords",
+  "expected_keyword": "accounts"
+ },
+ {
+  "question": "What are incident response phases?",
+  "expected_doc": "incident-response",
+  "expected_keyword": "contain"
+ },
+ {
+  "question": "What does containment do?",
+  "expected_doc": "incident-response",
+  "expected_keyword": "isolates"
+ },
+ {
+  "question": "What should be preserved before rebuilding?",
+  "expected_doc": "incident-response",
+  "expected_keyword": "evidence"
+ },
+ {
+  "question": "What comes after eradicate?",
+  "expected_doc": "incident-response",
+  "expected_keyword": "recover"
+ },
+ {
+  "question": "What is the final IR phase?",
+  "expected_doc": "incident-response",
+  "expected_keyword": "lessons"
+ },
+ {
+  "question": "What does a SIEM collect?",
+  "expected_doc": "siem",
+  "expected_keyword": "logs"
+ },
+ {
+  "question": "What do detection rules alert on?",
+  "expected_doc": "siem",
+  "expected_keyword": "suspicious"
+ },
+ {
+  "question": "What reduces false positives?",
+  "expected_doc": "siem",
+  "expected_keyword": "tuning"
+ },
+ {
+  "question": "SIEM logs come from endpoints and what?",
+  "expected_doc": "siem",
+  "expected_keyword": "cloud"
+ },
+ {
+  "question": "Impossible travel is detected by what?",
+  "expected_doc": "siem",
+  "expected_keyword": "rules"
+ },
+ {
+  "question": "What does vulnerability management scan?",
+  "expected_doc": "vuln-management",
+  "expected_keyword": "systems"
+ },
+ {
+  "question": "Which vulnerabilities are patched first?",
+  "expected_doc": "vuln-management",
+  "expected_keyword": "critical"
+ },
+ {
+  "question": "What verifies remediation?",
+  "expected_doc": "vuln-management",
+  "expected_keyword": "rescans"
+ },
+ {
+  "question": "Prioritisation uses severity and what?",
+  "expected_doc": "vuln-management",
+  "expected_keyword": "exposure"
+ },
+ {
+  "question": "What does vuln management track?",
+  "expected_doc": "vuln-management",
+  "expected_keyword": "patching"
+ },
+ {
+  "question": "What does IAM control?",
+  "expected_doc": "iam",
+  "expected_keyword": "access"
+ },
+ {
+  "question": "What is least privilege?",
+  "expected_doc": "iam",
+  "expected_keyword": "only"
+ },
+ {
+  "question": "What do access reviews remove?",
+  "expected_doc": "iam",
+  "expected_keyword": "stale"
+ },
+ {
+  "question": "Least privilege gives users access they what?",
+  "expected_doc": "iam",
+  "expected_keyword": "need"
+ },
+ {
+  "question": "IAM stands for identity and what?",
+  "expected_doc": "iam",
+  "expected_keyword": "access"
+ },
+ {
+  "question": "What does segmentation limit?",
+  "expected_doc": "network-security",
+  "expected_keyword": "lateral"
+ },
+ {
+  "question": "What do firewalls filter?",
+  "expected_doc": "network-security",
+  "expected_keyword": "traffic"
+ },
+ {
+  "question": "What captures packets?",
+  "expected_doc": "network-security",
+  "expected_keyword": "wireshark"
+ },
+ {
+  "question": "Firewalls filter by rules ports and what?",
+  "expected_doc": "network-security",
+  "expected_keyword": "protocols"
+ },
+ {
+  "question": "Wireshark is used for traffic what?",
+  "expected_doc": "network-security",
+  "expected_keyword": "analysis"
+ },
+ {
+  "question": "What does GRC align security with?",
+  "expected_doc": "grc",
+  "expected_keyword": "business"
+ },
+ {
+  "question": "What do risk registers track?",
+  "expected_doc": "grc",
+  "expected_keyword": "threats"
+ },
+ {
+  "question": "What do policies define?",
+  "expected_doc": "grc",
+  "expected_keyword": "behaviour"
+ },
+ {
+  "question": "Risk registers track likelihood and what?",
+  "expected_doc": "grc",
+  "expected_keyword": "impact"
+ },
+ {
+  "question": "GRC stands for governance risk and what?",
+  "expected_doc": "grc",
+  "expected_keyword": "compliance"
+ }
+]
