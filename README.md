@@ -100,5 +100,6 @@ Every serious project README also has a **How to access this project** section w
 1. [PrajiGPT](prajigpt/) — tiny GPT from scratch in NumPy (causal attention, hand-written backprop, Adam)
 2. [RAG From Scratch](rag-from-scratch/) — chunking, TF-IDF embeddings, cosine retrieval, cited answers
 3. [AI Agent](ai-agent-github/) — GitHub issue triage agent (classify, search codebase, fix plan)
+   - 🎬 **[Watch the demo video](https://htmlpreview.github.io/?https://github.com/prajwal-sharma-cyber/Praji69/blob/main/ai-agent-github/demo/index.html)** — intelligent questions, real answers (32s)
 4. [MCP Server](mcp-server-tools/) — Model Context Protocol server, 4 security tools
 5. [RAG Evals](rag-evals/) — 50-question benchmark: 86% hit@1, 98% hit@3, 98% keyword accuracy
