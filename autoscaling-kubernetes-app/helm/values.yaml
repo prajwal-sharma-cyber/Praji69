@@ -1,0 +1,4 @@
+replicaCount: 2
+image: autoscaling-demo:latest
+maxReplicas: 10
+cpuTarget: 60
