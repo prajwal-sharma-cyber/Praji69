@@ -1,4 +1,34 @@
+<div align="center">
+
 # Hi, I'm Prajwal Sharma 👋
+
+### Cybersecurity | IT Support Specialist | Service Desk Analyst
+**Melbourne, Australia · Master of Computing (Cyber Security) · Open to IT Support / Service Desk / SOC roles**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prajwal-sharma-503435175)
+[![Email](https://img.shields.io/badge/Email-sharmaprajwal67%40icloud.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharmaprajwal67@icloud.com)
+[![GitHub](https://img.shields.io/badge/GitHub-prajwal--sharma--cyber-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prajwal-sharma-cyber)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat&logo=microsoft&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat)
+![SIEM](https://img.shields.io/badge/SIEM_Triage-FF6B35?style=flat)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C1272D?style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+
+<img src="https://github-readme-stats.vercel.app/api?username=prajwal-sharma-cyber&show_icons=true&theme=tokyonight&hide_border=true" alt="Prajwal GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwal-sharma-cyber&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=prajwal-sharma-cyber&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+> **How to access:** Start with the 3 pinned projects below, open any repo README for clone/run steps, or try the fun interactive games and AI demos linked in this profile. All projects are defensive, tested, and use synthetic data only.
+
+---
 
 **Cyber Security graduate — Master of Computing (Cyber Security), Southern Cross University, Melbourne (Dec 2026).**
 I build small, tested Python tools for security operations: detection engineering, phishing triage, identity-threat detection, traffic analysis and security auditing. Every project here runs, has tests, and uses synthetic data only.
