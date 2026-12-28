@@ -34,6 +34,14 @@ footer{color:var(--muted);padding:36px 0}
 .face .code{position:absolute;right:4%;bottom:8%;font-family:ui-monospace,monospace;font-size:11px;color:#0f766e;background:rgba(255,255,255,.75);padding:4px 6px;border-radius:6px;text-align:left}
 .hero-cta{padding:22px 0 30px}.hero-cta .lead{margin:auto;color:#555}
 @media(max-width:700px){.split-grid{grid-template-columns:1fr 1fr}.face{grid-column:1/-1;order:-1;width:min(280px,72vw)}.split-side.left{text-align:center}.split-side.right{text-align:center}.split-side p{margin:auto}}
+
+.split-hero{--split:50%;cursor:ew-resize}
+.face .art,.face .paint{clip-path:inset(0 calc(100% - var(--split)) 0 0);transition:clip-path .35s ease}
+.face::after{content:"";position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.35);transition:left .35s ease}
+.split-side{transition:transform .35s ease,opacity .35s ease}
+.split-hero.focus-left .left{transform:scale(1.06)} .split-hero.focus-left .right{opacity:.55}
+.split-hero.focus-right .right{transform:scale(1.06)} .split-hero.focus-right .left{opacity:.55}
+.split-side{cursor:pointer}
 </style></head><body><div class="wrap">
 <nav><b>Prajwal Sharma</b><div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
 <header class="split-hero"><div class="eyebrow">Prajwal Sharma · Melbourne · Full work rights (485 to Apr 2030)</div>
@@ -85,4 +93,16 @@ footer{color:var(--muted);padding:36px 0}
 <section id="contact"><h2>Contact</h2><p>Looking for entry-level IT support, service desk, desktop support, SOC, GRC or IT risk roles in Melbourne. Available immediately, including afternoon, weekend and overnight shifts.</p>
 <p><a href="mailto:sharmaprajwal67@icloud.com">sharmaprajwal67@icloud.com</a> · <a href="https://www.linkedin.com/in/prajwal-sharma-503435175">LinkedIn</a> · <a href="https://github.com/prajwal-sharma-cyber">GitHub</a></p></section>
 <footer>Built by Prajwal Sharma · Melbourne, Australia · <a href="https://github.com/prajwal-sharma-cyber/Praji69/tree/main/portfolio-site">Source</a></footer>
-</div></body></html>
+</div>
+<script>
+(function(){var hero=document.querySelector('.split-hero');if(!hero)return;
+function setSplit(p){p=Math.max(18,Math.min(82,p));hero.style.setProperty('--split',p+'%');
+hero.classList.toggle('focus-left',p>58);hero.classList.toggle('focus-right',p<42);}
+hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect();setSplit((e.clientX-r.left)/r.width*100);});
+hero.addEventListener('mouseleave',function(){setSplit(50);});
+hero.querySelector('.left').addEventListener('click',function(){setSplit(78);});
+hero.querySelector('.right').addEventListener('click',function(){setSplit(22);});
+hero.addEventListener('touchmove',function(e){var t=e.touches[0],r=hero.getBoundingClientRect();setSplit((t.clientX-r.left)/r.width*100);},{passive:true});
+})();
+</script>
+</body></html>
