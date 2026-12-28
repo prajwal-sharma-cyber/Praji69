@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prajwal XP — Portfolio Desktop</title>
+<meta name="description" content="Prajwal Sharma — IT Support, Service Desk and Cybersecurity portfolio, XP desktop style.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:Tahoma,Verdana,Arial,sans-serif;overflow:hidden}
+body{background:linear-gradient(#3a7bd5 0%,#6fb7e9 42%,#a8d8f0 55%,#5da244 56%,#3e7d2e 100%)}
+body:before{content:"";position:fixed;inset:auto -10% -18% -10%;height:55%;background:radial-gradient(ellipse at 30% 0,#79c25a 0 45%,transparent 46%),radial-gradient(ellipse at 75% 10%,#4c9440 0 50%,transparent 51%);pointer-events:none}
+#desktop{position:fixed;inset:0 0 44px 0;padding:14px}
+.icons{display:grid;grid-template-rows:repeat(6,86px);grid-auto-flow:column;justify-content:start;gap:6px}
+.icon{width:92px;background:none;border:1px solid transparent;color:#fff;text-shadow:1px 1px 2px #000;cursor:pointer;font:12px Tahoma;padding:6px 2px;border-radius:4px}
+.icon:hover,.icon:focus{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5)}
+.icon span{display:block;font-size:34px;line-height:1.1;text-shadow:none}
+.win{position:absolute;width:min(560px,94vw);max-height:82vh;background:#ece9d8;border:2px solid #0831d9;border-radius:10px 10px 6px 6px;box-shadow:6px 8px 24px rgba(0,0,0,.45);display:none;flex-direction:column}
+.win.open{display:flex}
+.bar{background:linear-gradient(#0058e6,#3a93ff 12%,#288eff 40%,#127dff 88%,#036ffc);color:#fff;font-weight:700;font-size:14px;padding:7px 10px;border-radius:8px 8px 0 0;display:flex;justify-content:space-between;align-items:center;cursor:move;touch-action:none;user-select:none}
+.btns button{width:24px;height:22px;border:1px solid #fff;border-radius:4px;background:linear-gradient(#f3a08c,#d84b2a);color:#fff;font-weight:700;cursor:pointer;margin-left:3px}
+.btns button.min{background:linear-gradient(#7db3f5,#2b63c4)}
+.body{padding:14px 16px;overflow:auto;font-size:14px;line-height:1.5;color:#111}
+.body h1{font-size:24px;margin:.1em 0}.body h2{font-size:16px;color:#0b3d91;margin:14px 0 6px}
+a{color:#0b3d91}.card{display:block;background:#fff;border:1px solid #aca899;border-radius:6px;padding:10px 12px;margin:8px 0;text-decoration:none;color:#111}
+.card:hover{border-color:#0058e6;background:#eaf2ff}.card b{color:#0b3d91}
+.tag{display:inline-block;background:#dbe8fb;border:1px solid #8fb3e8;border-radius:10px;padding:1px 8px;margin:2px;font-size:12px}
+#taskbar{position:fixed;left:0;right:0;bottom:0;height:44px;background:linear-gradient(#245edb,#3f8cf3 9%,#245edb 18%,#245edb 92%,#1941a5);display:flex;align-items:center;gap:8px;padding-right:10px;z-index:999}
+#start{height:100%;border:0;border-radius:0 14px 14px 0;background:linear-gradient(#5eac56,#3c873c 50%,#2f6b2f);color:#fff;font:italic 700 18px Tahoma;padding:0 26px 0 16px;cursor:pointer;box-shadow:2px 0 6px rgba(0,0,0,.4)}
+.task{background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:4px;padding:6px 12px;cursor:pointer;font:12px Tahoma;max-width:180px;white-space:nowrap;overflow:hidden}
+#clock{margin-left:auto;color:#fff;font-size:13px;text-shadow:1px 1px 2px #000}
+#menu{position:fixed;left:0;bottom:44px;width:300px;background:#fff;border:2px solid #0831d9;border-radius:10px 10px 0 0;overflow:hidden;display:none;z-index:1000;box-shadow:6px -4px 20px rgba(0,0,0,.4)}
+#menu.open{display:block}#menu header{background:linear-gradient(#0058e6,#127dff);color:#fff;padding:14px;font-weight:700;font-size:17px}
+#menu button{display:block;width:100%;text-align:left;background:#fff;border:0;padding:11px 16px;font:14px Tahoma;cursor:pointer}
+#menu button:hover{background:#316ac5;color:#fff}
+.hint{position:fixed;right:16px;top:16px;background:rgba(255,255,230,.95);border:1px solid #999;border-radius:8px;padding:10px 12px;font-size:12px;max-width:230px;box-shadow:3px 3px 10px rgba(0,0,0,.3)}
+@media(max-width:640px){.hint{display:none}.icons{grid-template-rows:repeat(3,86px)}.win{left:3vw!important;top:12vh!important}}
+</style></head><body>
+<main id="desktop" aria-label="Portfolio desktop">
+<div class="icons" id="icons"></div>
+<div class="hint">👋 Welcome to <b>Prajwal XP</b><br>Double-click / tap an icon. Drag windows by their blue title bar.</div>
+<div id="wins"></div>
+</main>
+<nav id="menu" aria-label="Start menu"><header>🧑‍💻 Prajwal Sharma</header><div id="menuItems"></div></nav>
+<footer id="taskbar"><button id="start">⊞ start</button><div id="tasks"></div><span id="clock"></span></footer>
+<script>
+const GH="https://github.com/prajwal-sharma-cyber",RAW="https://raw.githack.com/prajwal-sharma-cyber";
+const card=(t,d,u)=>`<a class="card" href="${u}" target="_blank" rel="noopener"><b>${t}</b><br>${d}</a>`;
+const W=[
+{id:"about",icon:"🧑‍💻",title:"About Me",x:18,y:8,html:`<h1>Prajwal Sharma</h1><p><b>Cyber Security graduate | IT Support / Service Desk / SOC</b> — Melbourne, Australia. Full work rights (485 to April 2030), available immediately, all shifts OK.</p><p>Level 1/2 Microsoft 365 &amp; Windows support for 1,000+ users (TP), ITIL-aligned service management for 220+ users (eClerx), SIEM triage &amp; vulnerability scanning (CodeAspire).</p><h2>Skills</h2>${["Microsoft 365","Active Directory","Intune","Exchange Online","SharePoint","Windows Server","DHCP","SIEM triage","Wireshark","Jira Service Management","Python","SQL"].map(s=>`<span class="tag">${s}</span>`).join("")}<h2>Education</h2><p>Master of Computing (Cyber Security) — Southern Cross University, Dec 2026<br>Bachelor of Computer Applications — Presidency College, Bangalore</p>`},
+{id:"projects",icon:"🗂️",title:"My Projects",x:24,y:12,html:`<h1>Projects — click any card</h1>
+${card("🚀 API Lab","Browser API client + security-headers check, live demo",RAW+"/api-lab-new/main/index.html")}
+${card("🤖 PrajiGPT","Tiny GPT from scratch in NumPy — loss 3.25 → 0.98",GH+"/Praji69/tree/main/prajigpt")}
+${card("🔎 RAG From Scratch","Hand-coded TF-IDF retrieval with citations",GH+"/Praji69/tree/main/rag-from-scratch")}
+${card("📊 RAG Evals","50 questions — 86% hit@1, 98% hit@3",GH+"/Praji69/tree/main/rag-evals")}
+${card("🧠 AI Agent + MCP Server","GitHub issue triage agent; 4 security tools over JSON-RPC",GH+"/Praji69/tree/main/mcp-server-tools")}
+${card("📡 Network Traffic Analyzer","Beaconing &amp; exfiltration detection",GH+"/network-traffic-analyzer")}
+${card("🛡️ SOC / detection tools","Alert triage, MFA fatigue, impossible travel, log detection",GH+"/Praji69")}
+${card("☁️ Cloud portfolio builds","Serverless resume site + autoscaling Kubernetes app (portfolio builds, not production)",GH+"/Praji69/tree/main/serverless-resume-site")}
+${card("🧩 DSA LeetCode Easy","50 problems, solutions + tests + study plan",GH+"/Praji69/tree/main/dsa-leetcode-easy")}
+${card("🌐 Main portfolio","Interactive support / &lt;cyber&gt; portfolio",RAW+"/Praji69/main/portfolio-site/index.html")}`},
+{id:"games",icon:"🎮",title:"Games — Play Now",x:30,y:16,html:`<h1>Play in your browser 🎮</h1>
+${card("🎣 Phishing Spotter","Spot the phish before it hooks you",RAW+"/phishing-spotter-game/main/index.html")}
+${card("🔐 Password Strength Arcade","Arcade-style password strength game",RAW+"/password-strength-arcade/main/index.html")}
+${card("🖥️ SOC Triage Simulator","Triage alerts like a SOC analyst",RAW+"/soc-triage-simulator/main/index.html")}
+${card("🧪 API Lab live","Send real API requests from the browser",RAW+"/api-lab-new/main/index.html")}`},
+{id:"certs",icon:"🏅",title:"Certificates",x:36,y:10,html:`<h1>Certifications (Dec 2026)</h1>
+${card("EY–Microsoft AI Skills Passport","Verified certificate","https://gsp.ey.com/shared-certificate/b583a3824f4544d385e86ed5119e83c8")}
+${card("Deloitte Australia Cyber Job Simulation","Forage","https://www.theforage.com/simulations/deloitte-au/cyber-c1e3")}
+${card("NVIDIA — SONiC Essentials","NVIDIA Academy","https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139858")}
+${card("Microsoft — Introduction to Generative AI and Agents","Microsoft Learn","https://learn.microsoft.com/en-us/users/prajwalssharma-2508/achievements")}
+${card("Salesforce — Generative AI Basics","Trailhead badge, public profile","https://www.salesforce.com/trailblazer/a8993koc0o5iwu0yra")}
+<p>Also in progress: Fortinet NSE 1.</p>`},
+{id:"resume",icon:"📄",title:"Resume.txt",x:22,y:20,html:`<h1>Resume</h1><p>Latest ATS CV is on LinkedIn (Featured + Easy Apply).</p>
+${card("💼 LinkedIn profile","Experience, certifications &amp; featured resume","https://www.linkedin.com/in/prajwal-sharma-503435175")}
+${card("🐙 GitHub profile","Pinned projects, live demos, achievements",GH)}
+<p>Target roles: IT Support, Desktop Support, Service Desk Analyst, junior SOC / GRC / IT Risk — Melbourne or remote.</p>`},
+{id:"contact",icon:"✉️",title:"Contact",x:40,y:18,html:`<h1>Let's talk</h1>
+${card("✉️ Email","sharmaprajwal67@icloud.com","mailto:sharmaprajwal67@icloud.com")}
+${card("💼 LinkedIn","Connect with me","https://www.linkedin.com/in/prajwal-sharma-503435175")}
+${card("🐙 GitHub","github.com/prajwal-sharma-cyber",GH)}`}];
+let z=10;const wins=document.getElementById("wins"),icons=document.getElementById("icons"),tasks=document.getElementById("tasks"),menuItems=document.getElementById("menuItems");
+W.forEach(w=>{
+ const b=document.createElement("button");b.className="icon";b.innerHTML=`<span>${w.icon}</span>${w.title}`;b.onclick=()=>openWin(w.id);icons.appendChild(b);
+ const m=document.createElement("button");m.textContent=w.icon+" "+w.title;m.onclick=()=>{openWin(w.id);menu.classList.remove("open")};menuItems.appendChild(m);
+ const el=document.createElement("section");el.className="win";el.id="win-"+w.id;el.style.left=w.x+"vw";el.style.top=w.y+"vh";
+ el.innerHTML=`<div class="bar"><span>${w.icon} ${w.title}</span><span class="btns"><button class="min" aria-label="Minimise">_</button><button class="close" aria-label="Close">✕</button></span></div><div class="body">${w.html}</div>`;
+ wins.appendChild(el);
+ el.querySelector(".close").onclick=()=>{el.classList.remove("open");syncTasks()};
+ el.querySelector(".min").onclick=()=>{el.classList.remove("open");syncTasks()};
+ el.addEventListener("pointerdown",()=>el.style.zIndex=++z);
+ const bar=el.querySelector(".bar");let drag=null;
+ bar.addEventListener("pointerdown",e=>{if(e.target.tagName==="BUTTON")return;drag={x:e.clientX-el.offsetLeft,y:e.clientY-el.offsetTop};bar.setPointerCapture(e.pointerId)});
+ bar.addEventListener("pointermove",e=>{if(!drag)return;el.style.left=Math.max(0,Math.min(innerWidth-120,e.clientX-drag.x))+"px";el.style.top=Math.max(0,Math.min(innerHeight-90,e.clientY-drag.y))+"px"});
+ bar.addEventListener("pointerup",()=>drag=null);
+});
+function openWin(id){const el=document.getElementById("win-"+id);el.classList.add("open");el.style.zIndex=++z;syncTasks()}
+function syncTasks(){tasks.innerHTML="";W.forEach(w=>{const el=document.getElementById("win-"+w.id);if(!el.classList.contains("open"))return;const t=document.createElement("button");t.className="task";t.textContent=w.icon+" "+w.title;t.onclick=()=>openWin(w.id);tasks.appendChild(t)})}
+const menu=document.getElementById("menu");
+document.getElementById("start").onclick=e=>{e.stopPropagation();menu.classList.toggle("open")};
+document.addEventListener("click",e=>{if(!menu.contains(e.target))menu.classList.remove("open")});
+function tick(){clock.textContent=new Date().toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})}tick();setInterval(tick,20000);
+openWin("about");
+</script></body></html>
