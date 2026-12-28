@@ -1,6 +1,6 @@
 # DSA / LeetCode Easy — Beginner Sheet
 
-20 classic easy problems solved in Python, grouped by pattern. Built for interview prep: learn the pattern, not just the answer.
+50 classic easy problems solved in Python, grouped by pattern. Built for interview prep: learn the pattern, not just the answer.
 
 ## How to access this project
 
@@ -11,7 +11,7 @@ python3 -m unittest test_solutions.py -v
 ```
 
 No installs needed — Python 3 standard library only.
-Sample output: `Ran 1 test ... OK` (20 assertions inside).
+Sample output: `Ran 2 tests ... OK` (50 assertions inside).
 
 ## The sheet
 
@@ -37,12 +37,45 @@ Sample output: `Ran 1 test ... OK` (20 assertions inside).
 |18|Majority Element|Boyer-Moore|O(n)|
 |19|BFS Traversal|Queue|O(V+E)|
 |20|DFS Traversal|Stack|O(V+E)|
+|21|Plus One|Carry|O(n)|
+|22|Remove Duplicates|Two pointers|O(n)|
+|23|Search Insert|Binary search|O(log n)|
+|24|Length Last Word|Scan end|O(n)|
+|25|Roman to Integer|Map/subtract|O(n)|
+|26|Longest Common Prefix|Shrink prefix|O(n*m)|
+|27|Palindrome Number|Reverse half|O(log n)|
+|28|Sqrt(x)|Binary search|O(log n)|
+|29|Excel Column Title|Base-26|O(log n)|
+|30|Happy Number|Cycle set|O(log n)|
+|31|Isomorphic Strings|Mapping|O(n)|
+|32|Word Pattern|Mapping|O(n)|
+|33|Ransom Note|Counter|O(n+m)|
+|34|Find Difference|Counter|O(n)|
+|35|Intersection II|Counter|O(n+m)|
+|36|Third Maximum|Distinct top-3|O(n)|
+|37|Disappeared Numbers|Set|O(n)|
+|38|Island Perimeter|Grid edges|O(n*m)|
+|39|Max Consecutive Ones|Streak|O(n)|
+|40|Assign Cookies|Greedy|O(n log n)|
+|41|Lemonade Change|Greedy|O(n)|
+|42|Backspace Compare|Stack|O(n+m)|
+|43|Sort by Parity|Two pointers|O(n)|
+|44|Squares Sorted Array|Two pointers|O(n)|
+|45|Valid Mountain Array|Walk up/down|O(n)|
+|46|Height Checker|Sort compare|O(n log n)|
+|47|Even Digit Numbers|Digit count|O(n)|
+|48|Replace Greatest Right|Scan right|O(n)|
+|49|Check N Double Exist|Set|O(n)|
+|50|Power of Two|Bit trick|O(1)|
 
-## Study plan
+## Study plan — accelerated (5 days, 10/day)
 
-- Week 1: hash map, set, counter (1,4,5,15,16)
-- Week 2: two pointers (2,7,10,12)
-- Week 3: stack, binary search, Kadane (6,11,13)
-- Week 4: DP basics + graphs (14,19,20), redo all timed
+- Day 1: hash/set/counter (1,4,5,15,16,31,32,33,34,35)
+- Day 2: two pointers + binary search (2,6,7,10,12,22,23,28,43,44)
+- Day 3: arrays/greedy (3,13,18,21,36,37,39,40,41,45)
+- Day 4: strings/stack/math (8,9,11,17,24,25,26,27,29,30)
+- Day 5: DP/graphs/mixed (14,19,20,38,42,46,47,48,49,50), then redo misses timed
+
+Slower option: same days spread over 2 weeks, 5/day.
 
 Each solution in `solutions.py` has the idea + complexity in its docstring.
